@@ -1,0 +1,283 @@
+$date
+	Tue Jul 14 13:25:26 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module priority_lock_tb $end
+$var wire 4 ! grant [3:0] $end
+$var reg 1 " clk $end
+$var reg 4 # request [3:0] $end
+$var reg 1 $ reset $end
+$var integer 32 % errors [31:0] $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 4 & request [3:0] $end
+$var wire 1 $ reset $end
+$var reg 4 ' grant [3:0] $end
+$var reg 1 ( grant_valid $end
+$var reg 2 ) priority_pointer [1:0] $end
+$var reg 2 * selected_requester [1:0] $end
+$upscope $end
+$scope task apply_request $end
+$var reg 4 + request_value [3:0] $end
+$upscope $end
+$scope task check_grant $end
+$var reg 4 , expected_grant [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx ,
+bx +
+b0 *
+bx )
+0(
+b0 '
+b0 &
+b0 %
+0$
+b0 #
+0"
+b0 !
+$end
+#2000
+b0 )
+1$
+#5000
+1"
+#10000
+b0 +
+0$
+0"
+#15000
+1"
+#20000
+0"
+#21000
+b0 ,
+#22000
+b1 +
+#25000
+1"
+#30000
+1(
+b1 !
+b1 '
+b1 #
+b1 &
+0"
+#31000
+b1 ,
+#35000
+1(
+b1 !
+b1 '
+b1 )
+1"
+#36000
+b10 +
+#40000
+b1 *
+1(
+b10 !
+b10 '
+b10 #
+b10 &
+0"
+#41000
+b10 ,
+#45000
+1(
+b1 *
+b10 !
+b10 '
+b10 )
+1"
+#46000
+b100 +
+#50000
+1(
+b10 *
+b100 !
+b100 '
+b100 #
+b100 &
+0"
+#51000
+b100 ,
+#55000
+1(
+b10 *
+b100 !
+b100 '
+b11 )
+1"
+#56000
+b1000 +
+#60000
+1(
+b11 *
+b1000 !
+b1000 '
+b1000 #
+b1000 &
+0"
+#61000
+b1000 ,
+#65000
+1(
+b11 *
+b1000 !
+b1000 '
+b0 )
+1"
+#66000
+b1111 +
+#70000
+1(
+b0 *
+b1 !
+b1 '
+b1111 #
+b1111 &
+0"
+#71000
+b1 ,
+#75000
+b1 *
+1(
+b10 !
+b10 '
+b1 )
+1"
+#76000
+b10 ,
+#80000
+0"
+#85000
+1(
+b10 *
+b100 !
+b100 '
+b10 )
+1"
+#86000
+b100 ,
+#90000
+0"
+#95000
+1(
+b11 *
+b1000 !
+b1000 '
+b11 )
+1"
+#96000
+b1000 ,
+#100000
+0"
+#105000
+1(
+b0 *
+b1 !
+b1 '
+b0 )
+1"
+#106000
+b1 ,
+#110000
+0"
+#115000
+b1 *
+1(
+b10 !
+b10 '
+b1 )
+1"
+#116000
+b101 +
+#120000
+1(
+b10 *
+b100 !
+b100 '
+b101 #
+b101 &
+0"
+#121000
+b100 ,
+#125000
+1(
+b0 *
+b1 !
+b1 '
+b11 )
+1"
+#126000
+b1 ,
+#129000
+1(
+b1 !
+b1 '
+b0 )
+1$
+#130000
+0"
+#135000
+1"
+#140000
+1(
+b1 !
+b1 '
+b1111 #
+b1111 &
+0$
+0"
+#145000
+b1 *
+1(
+b10 !
+b10 '
+b1 )
+1"
+#146000
+b10 ,
+#150000
+0"
+#155000
+1(
+b10 *
+b100 !
+b100 '
+b10 )
+1"
+#156000
+b100 ,
+#160000
+0"
+#165000
+1(
+b11 *
+b1000 !
+b1000 '
+b11 )
+1"
+#166000
+b1000 ,
+#167000
+0(
+b0 *
+b0 !
+b0 '
+b0 #
+b0 &
+#170000
+0"
+#175000
+1"
+#177000
